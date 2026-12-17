@@ -19,35 +19,34 @@
       </p>
       <div>
         <p>Loại phòng</p>
+        <input type="radio" id="phong-4" name="loai_phong" value="phong_4" required>
         <label for="phong-4">Phòng 4 người</label>
-        <input type="radio" value="phong_4" name="loai_phong" required id="phong-4">
+        <input type="radio" id="phong-6" name="loai_phong" value="phong_6">
         <label for="phong-6">Phòng 6 người</label>
-        <input type="radio" value="phong_6" name="loai_phong" required id="phong-6">
       </div>
       <br>
       <div>
-        <label for="khunha">Khu nhà</label>
-        <select name="khu_nha" id="khunha">
+        <label for="khu-nha">Khu nhà</label>
+        <select id="khu-nha" name="khu_nha">
           <option value="nha_a">Nhà A</option>
           <option value="nha_b">Nhà B</option>
           <option value="nha_c">Nhà C</option>
         </select>
       </div>
       <div>
-        <p>Tiện ích</p>
+        <p>Tiện ích muốn dùng:</p>
+        <input type="checkbox" id="may-giat" name="tien_ich" value="may_giat">
         <label for="may-giat">Máy giặt chung</label>
-        <input type="checkbox" name="tien_ich" id="may-giat" value="may_giat" >
+        <input type="checkbox" id="tu-lanh" name="tien_ich" value="tu_lanh">
         <label for="tu-lanh">Tủ lạnh chung</label>
-        <input type="checkbox" name="tien_ich" id="tu-lanh" value="tu_lanh" >
+        <input type="checkbox" id="de-xe" name="tien_ich" value="de_xe">
         <label for="de-xe">Chỗ để xe đạp</label>
-        <input type="checkbox" name="tien_ich" id="de-xe" value="de_xe" >
       </div>
       <br>
       <div>
-        <label for="ghichu">Ghi chú</label>
-        <textarea maxlength="150" name="ghi_chu" id="ghichu"></textarea>
+        <label for="ghi-chu">Ghi chú</label>
+        <textarea id="ghi-chu" name="ghi_chu" maxlength="150"></textarea>
       </div>
-      <br>
       <button type="submit">Gửi phiếu</button>
       <button type="reset">Nhập lại</button>
     </form>
